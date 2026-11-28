@@ -36,6 +36,7 @@ https://docs.google.com/spreadsheets/d/1KV73ptWdKGrVG_dtNx0OEwF6fD8B3iBCqDj3Uy5E
 > ⚠️ The computed columns (Trial ends, Trial day, Mins to first DM, Next touch) are **one formula in
 > the header row** each. Don't type over those header cells, and don't fill formulas down: Zapier adds
 > each new lead below the last non-empty row.
+
 Columns Zapier fills: `Joined at`, `Name`, `Email`, `Main bottleneck`, `Focus`, `Stage`.
 Everything else (trial day, at-risk colour, dashboard) calculates on its own.
 
