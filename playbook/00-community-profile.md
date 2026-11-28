@@ -11,7 +11,7 @@
 | Trial framing | "7-day tutorial" |
 | Members | 1,720 total, ~12 online when checked |
 | Skool plan | Pro (Zapier plugin should be available) |
-| The call | **"The Clarity Session": free, 30 min, "find your #1 bottleneck"** |
+| The call | **"The Clarity Session": free, 30 min, "find your #1 bottleneck"**. Book: https://calendly.com/jorick-adhd-masters/free-clarity-session-30min |
 | Ads tracking | Google Ads + Meta Conversions plugins on |
 
 ## The offer (page wording)
@@ -39,16 +39,13 @@ The Clarity Session · Standard Mastery Tools.
 ## Membership questions (current)
 1. What are you most focused on improving? Health / Wealth / Relationships
 2. What's your best email? *(For bonus gifts)*
-3. What's your phone number? *(Reduces bots)*
+3. What's your main bottleneck right now? *(changed 2026-11-28; phone dropped)*
 
 ---
 
 ## ⚠️ Issues found that hurt onboarding
 
-1. **Phone consent.** The phone question says *"(Reduces bots)"*, so members did **not** agree to
-   be contacted by WhatsApp/SMS. Texting them anyway is a GDPR risk (you're in NL) and feels creepy.
-   **Fix:** change it to *"Your WhatsApp number? (I'll send your Clarity Session invite + reminders)"*.
-   Until then, use phone only for reminders of calls they booked themselves.
+1. ~~Phone consent~~: **solved**, phone question removed. Channels are Skool DM + email.
 2. **Posting is locked until level 3** (`minPostLevel = 3`). New trial members are level 1, so they
    **can't post an intro or a win** during the tutorial. That kills the "post your first win" loop.
    **Fix:** lower it to level 1, or add a "Welcome / Intro" category new members can post in, or

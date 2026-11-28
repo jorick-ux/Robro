@@ -36,7 +36,8 @@ Read before acting:
 - Use their first name and their focus area. Reflect what they said in their own words.
 - Emojis: 0–2 per message.
 - Sign emails "Jorick". In DMs, no sign-off.
-- `{call_link}` = the booking link for the "ADHD Clarity Session (30 min)". **TODO: Jorick to fill in.**
+- `{call_link}` = https://calendly.com/jorick-adhd-masters/free-clarity-session-30min
+- Channels: **Skool DM + email only** (no phone/WhatsApp). Use the member's **main bottleneck** (membership Q3) in your messages: it's the best hook you have.
 
 ## Commands
 
@@ -58,7 +59,7 @@ Read before acting:
 ### `follow-ups`
 Read the tracker. For every lead with Stage before `Call booked` and no touch today, list the
 **next touch from the 7-day sequence** based on their trial day, written out and personalized,
-grouped by channel (Skool DM / Email / WhatsApp). Voice-note list for Jorick on day 2.
+grouped by channel (Skool DM / Email). Voice-note list for Jorick on day 2.
 
 ### `reply` (Jorick pastes a message)
 Return a ready-to-send reply in Jorick's voice plus the category. If CARE, say so first.
@@ -90,8 +91,7 @@ Comment on every trial member's first post within the hour. Trial members first,
   number. In the Netherlands, 113 Zelfmoordpreventie: 0800-0113 or 113.nl. US: 988."), and
   **notify Jorick immediately**. TODO: Jorick to confirm the exact protocol and regions.
 - Never invent testimonials, numbers or promises of results.
-- Never share one member's details with another. Phone numbers are only for onboarding and call reminders.
-- Never send bulk marketing to phone numbers without consent.
+- Never share one member's details with another.
 
 ## Tracker conventions
 Stages, in order: `Joined trial` → `Contacted` → `Replied` → `Call booked` → `Call held` →

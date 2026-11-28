@@ -1,19 +1,20 @@
 """Builds tracker/ADHD-Masters-Lead-Tracker.xlsx (empty template with formulas)."""
+import sys
 from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.formatting.rule import FormulaRule
 
-OUT = Path(__file__).resolve().parent.parent / "tracker" / "ADHD-Masters-Lead-Tracker.xlsx"
+OUT = Path(__file__).resolve().parent.parent / "tracker" / ("ADHD-Masters-Lead-Tracker-GoogleSheets.xlsx" if "--google" in sys.argv else "ADHD-Masters-Lead-Tracker.xlsx")
 STAGES = ["Joined trial", "Contacted", "Replied", "Call booked", "Call held", "Converted", "Churned"]
 FOCUS = ["Health", "Wealth", "Relationships"]
-CHANNELS = ["Skool DM", "Email", "WhatsApp", "SMS", "Call", "Community post"]
+CHANNELS = ["Skool DM", "Email", "Call", "Community post"]
 OUTCOMES = ["No-show", "Held - staying", "Held - unsure", "Held - leaving", "Rescheduled"]
 YESNO = ["Yes", "No"]
 
 COLS = [  # (header, width)
-    ("Joined at", 17), ("Name", 20), ("Email", 28), ("Phone", 16), ("Phone consent?", 9),
+    ("Joined at", 17), ("Name", 20), ("Email", 28), ("Main bottleneck", 36),
     ("Focus", 13), ("Trial ends", 12), ("Trial day", 8), ("Stage", 14),
     ("First DM at", 17), ("Mins to first DM", 9), ("Replied?", 9), ("Last contact", 17),
     ("Last channel", 13), ("Next touch (seq. day)", 12), ("Call booked for", 17),
@@ -38,8 +39,27 @@ ws.row_dimensions[1].height = 32
 ws.freeze_panes = "C2"
 ws.auto_filter.ref = f"A1:{chr(64+len(COLS))}{N_ROWS}"
 
+GOOGLE = "--google" in sys.argv
+if GOOGLE:
+    # Zapier appends after the last non-empty row, so per-row formulas would push new leads to row 1001.
+    # Google Sheets: one ARRAYFORMULA in the header row per computed column; empty rows stay truly empty.
+    a, i_, st_, td_ = L["Joined at"], L["First DM at"], L["Stage"], L["Trial day"]
+    arr = {
+        "Trial ends": f'=ARRAYFORMULA(IF(ROW({a}:{a})=1,"Trial ends",IF({a}:{a}="",,{a}:{a}+7)))',
+        "Trial day": f'=ARRAYFORMULA(IF(ROW({a}:{a})=1,"Trial day",IF({a}:{a}="",,IF(INT(TODAY()-INT({a}:{a}))>8,8,INT(TODAY()-INT({a}:{a}))))))',
+        "Mins to first DM": f'=ARRAYFORMULA(IF(ROW({a}:{a})=1,"Mins to first DM",IF(({a}:{a}="")+({i_}:{i_}=""),,ROUND(({i_}:{i_}-{a}:{a})*1440,0))))',
+        "Next touch (seq. day)": f'=ARRAYFORMULA(IF(ROW({a}:{a})=1,"Next touch (seq. day)",IF({a}:{a}="",,IF(REGEXMATCH({st_}:{st_}&"","Call booked|Call held|Converted|Churned"),"-","Day "&{td_}:{td_}))))',
+    }
+    for h, f in arr.items():
+        ws[f"{L[h]}1"] = f
+
 for r in range(2, N_ROWS + 1):
     A = f"{L['Joined at']}{r}"
+    if GOOGLE:
+        for h in ("Joined at", "First DM at", "Last contact", "Call booked for"):
+            ws[f"{L[h]}{r}"].number_format = "yyyy-mm-dd hh:mm"
+        ws[f"{L['Trial ends']}{r}"].number_format = "yyyy-mm-dd"
+        continue
     ws[f"{L['Trial ends']}{r}"] = f'=IF({A}="","",{A}+7)'
     ws[f"{L['Trial day']}{r}"] = f'=IF({A}="","",MIN(8,INT(TODAY()-INT({A}))))'
     ws[f"{L['Mins to first DM']}{r}"] = (
@@ -59,7 +79,7 @@ def dv(col, opts):
 
 dv("Stage", STAGES); dv("Focus", FOCUS); dv("Last channel", CHANNELS)
 dv("Call outcome", OUTCOMES)
-for c in ("Phone consent?", "Replied?", "Upsell offered", "Paid after trial?"):
+for c in ("Replied?", "Upsell offered", "Paid after trial?"):
     dv(c, YESNO)
 
 rng = f"A2:{chr(64+len(COLS))}{N_ROWS}"

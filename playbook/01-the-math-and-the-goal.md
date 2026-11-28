@@ -32,9 +32,9 @@ Upsells sold on calls (coaching, AI-agent hours) come **on top** of this and are
 Track them separately in the tracker (`Call outcome` + `Upsell $` columns).
 
 ## Funnel stages tracked (tracker → "Leads" sheet)
-1. **Joined trial** – membership answers captured (email, phone, focus)
+1. **Joined trial** – membership answers captured (focus, email, main bottleneck)
 2. **Contacted** – first DM sent (< 5 min)
-3. **Replied** – they responded anywhere (Skool DM, email, WhatsApp/SMS)
+3. **Replied** – they responded anywhere (Skool DM or email)
 4. **Call booked**
 5. **Call held**
 6. **Converted** (paid after day 7) / **Churned**

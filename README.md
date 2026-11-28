@@ -11,9 +11,10 @@ so that at least 1 in 2 trials converts and ads pay for themselves in month 1.
 | `playbook/02-speed-to-lead-system.md` | 5-minute follow-up setup (Skool Auto-DM, Zapier, email, agent inbox watch) |
 | `playbook/03-7-day-sequence.md` | Day-by-day messages, trial → Clarity Session |
 | `.claude/skills/adhd-masters-cm/SKILL.md` | The community-manager agent (`check-inbox`, `follow-ups`, `reply`, `daily-report`, `community-pulse`) |
-| `tracker/ADHD-Masters-Lead-Tracker.xlsx` | Leads, dashboard and touch log (upload to Google Sheets for Zapier) |
+| `tracker/ADHD-Masters-Lead-Tracker.xlsx` | Leads, dashboard and touch log (Excel version, used by `import_leads.py`) |
+| `tracker/ADHD-Masters-Lead-Tracker-GoogleSheets.xlsx` | Google Sheets build (header-row formulas, safe for Zapier). Live copy: [Google Sheet](https://docs.google.com/spreadsheets/d/1KV73ptWdKGrVG_dtNx0OEwF6fD8B3iBCqDj3Uy5E3zg/edit) |
 | `scripts/import_leads.py` | Import a Skool member CSV into the tracker (dedupes on email) |
-| `scripts/build_tracker.py` | Rebuilds the blank tracker |
+| `scripts/build_tracker.py` | Rebuilds the blank tracker (`--google` for the Sheets version) |
 
 ```bash
 python3 scripts/import_leads.py ~/Downloads/skool-members.csv

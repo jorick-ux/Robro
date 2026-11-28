@@ -19,7 +19,7 @@ MAP = {
     "Joined at": ["joined", "approved", "date"],
     "Name": ["name"],
     "Email": ["best email", "email"],
-    "Phone": ["phone"],
+    "Main bottleneck": ["bottleneck"],
     "Focus": ["focused", "improving", "focus"],
 }
 
@@ -76,7 +76,7 @@ def main(csv_path):
             "Joined at": parse_date(row.get(cols["Joined at"], "")) if cols["Joined at"] else None,
             "Name": name,
             "Email": (row.get(cols["Email"], "") or "").strip() if cols["Email"] else "",
-            "Phone": (row.get(cols["Phone"], "") or "").strip() if cols["Phone"] else "",
+            "Main bottleneck": (row.get(cols["Main bottleneck"], "") or "").strip() if cols["Main bottleneck"] else "",
             "Focus": (row.get(cols["Focus"], "") or "").strip() if cols["Focus"] else "",
         }
         key = (rec["Email"] or rec["Name"]).strip().lower()
@@ -93,7 +93,6 @@ def main(csv_path):
                 if v:
                     ws.cell(r, head[k], v)
             ws.cell(r, head["Stage"], "Joined trial")
-            ws.cell(r, head["Phone consent?"], "No")
             added += 1
     wb.save(TRACKER)
     print(f"Added {added} new leads, filled {updated} empty fields. Saved {TRACKER}")

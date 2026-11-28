@@ -6,38 +6,42 @@
 short, one idea and one ask, no guilt ("you haven't…"), use their focus (Health / Wealth /
 Relationships), make the next step take less than 2 minutes, and use emojis sparingly.
 
-Placeholders: `{first}`, `{focus}`, `{call_link}`, `{start_here_link}`, `{win_lesson_link}`.
+Placeholders: `{first}`, `{focus}`, `{bottleneck}` (membership Q3), `{call_link}` = https://calendly.com/jorick-adhd-masters/free-clarity-session-30min, `{start_here_link}`, `{win_lesson_link}`.
 
 ---
 
 ## Day 0: Join (the first 60 minutes decide a lot)
 
-### Skool Auto-DM (instant)
-> Hey {first}! 👋 Jorick here. Really glad you're in.
+### Skool Auto-DM (live ✅, 1–5 min)
+> Hey #NAME# ❤️‍🔥
 >
-> Quick question so I can point you in the right direction:
-> **what's the ONE thing you'd love to have handled 30 days from now?**
+> Congrats on starting your adventure to master life and business with ADHD!
 >
-> (One sentence is perfect. No essay needed 😄)
-
-*Why:* a question gets a reply, and a reply opens the conversation. The booking link comes in the next message.
+> My goal is to help you do so to the best of my ability so if you're up for it I would love to meet you.
+>
+> Here's my link: https://calendly.com/jorick-adhd-masters/free-clarity-session-30min
+>
+> See you soon?
 
 ### Email 1 (1–5 min), subject: "{first}, your first 2 minutes in ADHD Masters"
 > Hey {first},
 >
-> Welcome! You told us you're focused on **{focus}** right now. Good, we'll start there.
+> Welcome to the tutorial! You said your main bottleneck right now is:
+> *"{bottleneck}"*
+>
+> Good.. that's exactly what we'll crack first.
 >
 > Two things, that's it:
 >
 > 1. **Grab a free 30-min Clarity Session with me** → {call_link}
->    We'll pick your #1 priority and make a simple plan that fits an ADHD brain.
+>    We'll dig into that bottleneck and make a simple plan that fits an ADHD brain.
 >    The people who do this call get way more out of the community.
 > 2. **Do the 5-minute quick win** → {win_lesson_link}
 >
 > Talk soon,
 > Jorick
 
-### When they reply to the Auto-DM → agent reply (within 5 min)
+### When they reply to the Auto-DM without booking → agent reply (within 5 min)
 > Love that, {first}. {one-line reflection of what they said, e.g. "Getting your mornings back is huge."}
 >
 > Honestly the fastest way to make that happen is a 30-min call with me. We'll map out your
@@ -46,9 +50,10 @@ Placeholders: `{first}`, `{focus}`, `{call_link}`, `{start_here_link}`, `{win_le
 > Here's my calendar → {call_link}
 > Pick whatever slot works. Earliest is best, while the motivation is fresh 🔥
 
-### +60 min, not booked → WhatsApp/SMS (ONLY after the phone question is changed to ask consent, see 00-community-profile.md)
-> Hey {first}, Jorick from ADHD Masters 👋 Saw you just joined. Want me to save you a spot for a
-> 30-min clarity session? {call_link}
+### +2 hours, not booked → Email 1b, subject: "quick one {first}"
+> Saw you joined ADHD Masters. You mentioned *"{bottleneck}"*.
+> 30 min with me and you'll know your next move → {call_link}
+> Jorick
 
 ---
 
@@ -64,7 +69,7 @@ Placeholders: `{first}`, `{focus}`, `{call_link}`, `{start_here_link}`, `{win_le
 ## Day 2: Personal touch (booking deadline)
 - **Jorick sends a 30–45 sec voice note or Loom in Skool DM** (highest-converting touch, batch these once a day):
   "Hey {first}, saw you're working on {focus}…"
-- **If still not booked → WhatsApp/SMS:**
+- **If still not booked → Email:** subject "2 slots tomorrow"
   > {first}, I've got 2 clarity session slots open tomorrow. Want one? {call_link}
 
 ## Day 3: Proof
@@ -75,15 +80,15 @@ Placeholders: `{first}`, `{focus}`, `{call_link}`, `{start_here_link}`, `{win_le
 ## Day 4: Make it easy
 - **DM:**
   > {first}, no pressure at all. If a call feels like a lot right now, just answer this:
-  > **what's the biggest thing getting in your way with {focus}?** I'll send you a personal tip back.
+  > **you said "{bottleneck}". What have you already tried?** I'll send you a personal tip back.
   *(Low-friction alternative. Their answer often turns into a call.)*
 
 ## Day 5: Last call window
-- **WhatsApp/SMS + Email 4:** "Your trial ends in 2 days. Let's make sure you leave with a plan."
+- **Email 4 + Skool DM:** "Your trial ends in 2 days. Let's make sure you leave with a plan."
   Include the call link and 2 specific open slots.
 
 ## Day 6: Trial ends tomorrow
-- **Email 5 + DM:** What they keep for $25/month (calls, community, classroom, rituals).
+- **Email 5 + DM:** What they keep for their monthly price (calls, community, classroom, rituals).
   What they've already done (the agent personalizes this from the tracker).
   Ask one more time for a call: "Let's talk before you decide."
 
