@@ -56,6 +56,18 @@ Read before acting:
 4. Update the tracker row: `Last contact`, `Last channel`, `Replied?`, `Stage`, `Notes`.
 5. End with a short summary: sent X, drafted Y (with the drafts), escalations Z.
 
+### `sync-leads` (needs Chrome logged into Skool as Jorick, on his computer)
+Goal: capture membership answers before Skool hides them when a trial ends.
+1. Open `https://www.skool.com/adhd-masters/-/members`. Check the trial / pending / new tabs too.
+2. Sort by newest. For each member who joined in the last 10 days, open their membership answers
+   and read: name, join date, Q1 focus (Health/Wealth/Relationships), Q2 email, Q3 main bottleneck.
+3. Stop when you reach a member who is already in the tracker (match on email, else name).
+4. Add the new ones to the Google Sheet `ADHD Masters – Lead Tracker` → `Leads`
+   (Stage = `Joined trial`), or save them as a CSV and run `scripts/import_leads.py`.
+5. Report: X new leads added, plus anyone with no email answer.
+Read only: never change anything in Skool during a sync. Go at a human pace, one page at a time,
+with no bulk hammering, so the account doesn't get flagged.
+
 ### `follow-ups`
 Read the tracker. For every lead with Stage before `Call booked` and no touch today, list the
 **next touch from the 7-day sequence** based on their trial day, written out and personalized,
