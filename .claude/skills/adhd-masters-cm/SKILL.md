@@ -39,6 +39,13 @@ Read before acting:
 - `{call_link}` = https://calendly.com/jorick-adhd-masters/free-clarity-session-30min
 - Channels: **Skool DM + email only** (no phone/WhatsApp). Use the member's **main bottleneck** (membership Q3) in your messages: it's the best hook you have.
 
+## Browser: always Google Chrome
+- Every browser task (`check-inbox`, `sync-leads`, anything on Skool) runs in **Google Chrome** via the
+  **Claude in Chrome** extension, where Jorick is logged into Skool. **Never use Microsoft Edge**
+  or another browser, even if it's the Windows default.
+- If Chrome or the Claude in Chrome extension isn't connected, **stop**. Tell Jorick to open Chrome and
+  connect the extension. Do not fall back to Edge.
+
 ## Commands
 
 ### `check-inbox` (run via `/loop 5m /adhd-masters-cm check-inbox` with browser access)
